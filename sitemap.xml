@@ -1,9 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://dawoometal119.kr/</loc>
     <lastmod>2026-12-23</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://dawoometal119.kr/og-image.png</image:loc>
+      <image:title>다우금속 방화셔터·방화문 보수·시공 전문</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dawoometal119.kr/images/case-01-shutter-guide-rail.jpg</image:loc>
+      <image:title>안산 공장 방화셔터 가이드레일 교체 시공 후</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dawoometal119.kr/images/case-02-shutter-auto-closer.jpg</image:loc>
+      <image:title>안산 공장 방화셔터 자동폐쇄기 교체 및 배선 정비 후</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dawoometal119.kr/images/case-03-shutter-controller.jpg</image:loc>
+      <image:title>안산 공장 방화셔터 2단 연동제어기 교체 완료</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dawoometal119.kr/images/case-04-fire-door-floor-repair.jpg</image:loc>
+      <image:title>서울 양개 방화문 바닥걸림 보수 후 닫힘 상태</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dawoometal119.kr/images/case-05-fire-door-closer-device.jpg</image:loc>
+      <image:title>서울 방화문 자동폐쇄장치 교체 시공 후</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dawoometal119.kr/images/case-06-fire-door-field-check.jpg</image:loc>
+      <image:title>평택 방화문 점검 및 보수 작업 현장</image:title>
+    </image:image>
   </url>
 </urlset>
