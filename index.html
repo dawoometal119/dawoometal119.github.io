@@ -632,6 +632,31 @@
   @media (max-width: 520px) {
     .gallery-grid { grid-template-columns: 1fr; }
   }
+  /* Service cards with background photo */
+  .card.card-photo {
+    position: relative; overflow: hidden;
+    background-size: cover; background-position: center;
+    background-color: var(--navy-900);
+    color: #fff;
+    border-color: rgba(255,255,255,.16);
+  }
+  .card.card-photo::before {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(180deg, rgba(11,27,43,.76) 0%, rgba(11,27,43,.86) 55%, rgba(11,27,43,.92) 100%);
+  }
+  .card.card-photo > * { position: relative; z-index: 1; }
+  .card.card-photo h3 { color: #fff; }
+  .card.card-photo p { color: #d5e0eb; }
+  .card.card-photo .check-list li { color: #edf2f7; }
+  .card.card-photo .card-icon {
+    background: rgba(255,255,255,.12);
+    border: 1px solid rgba(255,255,255,.22);
+    color: #ff8a94;
+  }
+  .card.card-bg-shutter { background-image: url("images/case-01-shutter-guide-rail.jpg"); }
+  .card.card-bg-door { background-image: url("images/case-04-fire-door-floor-repair.jpg"); }
+  .card.card-bg-parts { background-image: url("images/case-02-shutter-auto-closer.jpg"); }
+
 </style>
 </head>
 <body>
@@ -722,7 +747,7 @@
       </div>
 
       <div class="cards">
-        <article class="card">
+        <article class="card card-photo card-bg-shutter">
           <div class="card-icon" aria-hidden="true">
             <svg class="ico" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14h18"/></svg>
           </div>
@@ -736,7 +761,7 @@
           </ul>
         </article>
 
-        <article class="card">
+        <article class="card card-photo card-bg-door">
           <div class="card-icon" aria-hidden="true">
             <svg class="ico" viewBox="0 0 24 24"><path d="M5 21V4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17"/><path d="M3 21h18"/><circle cx="15.5" cy="12" r="1"/></svg>
           </div>
@@ -750,7 +775,7 @@
           </ul>
         </article>
 
-        <article class="card">
+        <article class="card card-photo card-bg-parts">
           <div class="card-icon" aria-hidden="true">
             <svg class="ico" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
           </div>
